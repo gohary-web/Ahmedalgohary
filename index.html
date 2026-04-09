@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar" prefix="og: https://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>منصة الجوهري | المواد الشرعية للمرحلتين الثانوية والإعدادية</title>
+    <meta name="description" content="منصة المواد الشرعية للشيخ أحمد الجوهري. دورات تعليمية متكاملة للمرحلتين الثانوية والإعدادية.">
+    <link rel="canonical" href="https://ahmed-algohary.com/">
+    <meta property="og:image" content="https://ahmed-algohary.com/wp-content/uploads/2026/02/Logo-Header.svg">
+    <link rel="icon" href="https://ahmed-algohary.com/wp-content/uploads/2026/02/icon.svg">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Cairo', 'GraphicSchool', sans-serif;
+            background: #ffffff;
+            color: #1a2b3e;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FFBA00;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #001A42;
+        }
+        /* Smooth Scroll Behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        /* ========== PROFESSIONAL TOOLBAR ========== */
+        .top-toolbar {
+            background: linear-gradient(135deg, #001A42 0%, #002856 100%);
+            color: white;
+            padding: 8px 0;
+            position: relative;
+            z-index: 1001;
+            overflow: hidden;
+        }
+        .top-toolbar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #FFBA00, #FFD700, #FFBA00);
+            animation: shimmer 2s infinite;
+        }
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        .toolbar-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .toolbar-info {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+        .toolbar-info span {
+            font-size: 13px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+        }
+        .toolbar-info span i {
+            color: #FFBA00;
+            font-size: 14px;
+        }
+        .toolbar-info span:hover {
+            transform: translateX(-3px);
+            color: #FFBA00;
+            cursor: default;
+        }
+        .toolbar-social {
+            display: flex;
+            gap: 15px;
+        }
+        .toolbar-social a {
+            color: white;
+            font-size: 14px;
+            transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+        }
+        .toolbar-social a:hover {
+            background: #FFBA00;
+            color: #001A42;
+            transform: translateY(-3px) rotate(360deg);
+        }
+        .toolbar-date {
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,186,0,0.15);
+            padding: 4px 12px;
+            border-radius: 30px;
+        }
+        .toolbar-date i {
+            color: #FFBA00;
+        }
+        
+        /* Header Premium */
+        .header-premium {
+            background: #ffffff;
+            box-shadow: 0 10px 30px -15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            background: rgba(255,255,255,0.95);
+            transition: all 0.3s;
+        }
+        .header-premium.scrolled {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            padding: 5px 0;
+        }
+        .nav-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+            flex-wrap: wrap;
+            transition: padding 0.3s;
+        }
+        .logo-area img {
+            height: 60px;
+            width: auto;
+            transition: transform 0.25s ease;
+        }
+        .logo-area img:hover {
+            transform: scale(1.02);
+        }
+        .main-nav {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+        .nav-links li {
+            position: relative;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #001A42;
+            transition: 0.3s;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background: #FFBA00;
+            transition: width 0.3s ease;
+        }
+        .nav-links a:hover::after,
+        .nav-links .active a::after {
+            width: 100%;
+        }
+        .nav-links a:hover, .nav-links .active a {
+            color: #FFBA00;
+        }
+        .dropdown-menu {
+            position: absolute;
+            top: 40px;
+            right: 0;
+            background: white;
+            min-width: 200px;
+            box-shadow: 0 20px 35px -10px rgba(0,0,0,0.1);
+            border-radius: 20px;
+            padding: 12px 0;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            z-index: 99;
+            transform: translateY(-10px);
+        }
+        .nav-links li:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(5px);
+        }
+        .dropdown-menu li {
+            list-style: none;
+        }
+        .dropdown-menu a {
+            padding: 8px 20px;
+            display: block;
+        }
+        .dropdown-menu a::after {
+            display: none;
+        }
+        .btn-login {
+            background: #FFBA00;
+            padding: 10px 28px;
+            border-radius: 40px;
+            font-weight: 700;
+            text-decoration: none;
+            color: #001A42;
+            transition: 0.3s;
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-login::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255,255,255,0.3);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        .btn-login:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        .btn-login:hover {
+            background: #001A42;
+            color: #FFBA00;
+            transform: translateY(-2px);
+        }
+        .cart-icon {
+            position: relative;
+            margin-left: 15px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .cart-icon:hover {
+            transform: scale(1.1);
+        }
+        .cart-icon i {
+            font-size: 1.6rem;
+            color: #001A42;
+        }
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -12px;
+            background: #FFBA00;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 11px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        .mobile-toggle {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .mobile-toggle:hover {
+            transform: rotate(90deg);
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #FEF9E6 0%, #FFFFFF 100%);
+            padding: 60px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,186,0,0.03) 0%, transparent 70%);
+            animation: rotate 30s linear infinite;
+        }
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .hero-grid {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-content {
+            flex: 1;
+        }
+        .hero-title {
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1.2;
+            color: #001A42;
+        }
+        .hero-title span {
+            color: #FFBA00;
+            position: relative;
+            display: inline-block;
+        }
+        .hero-title span::after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: rgba(255,186,0,0.3);
+            border-radius: 4px;
+            z-index: -1;
+        }
+        .hero-desc {
+            font-size: 18px;
+            color: #5a6e7c;
+            margin: 20px 0 32px;
+        }
+        .btn-hero {
+            background: #FFBA00;
+            padding: 14px 38px;
+            border-radius: 60px;
+            font-weight: 700;
+            color: #001A42;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: 0.3s;
+            box-shadow: 0 12px 20px rgba(255,186,0,0.25);
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-hero::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255,255,255,0.3);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        .btn-hero:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 56px;
+            box-shadow: 0 25px 40px -12px rgba(0,0,0,0.15);
+            transition: transform 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+        .hero-image img:hover {
+            transform: scale(1.02) translateY(-5px);
+        }
+        
+        /* Section Title */
+        .section-title {
+            text-align: center;
+            margin: 50px 0 30px;
+        }
+        .section-title h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #001A42;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title h2:after {
+            content: '';
+            width: 70px;
+            height: 4px;
+            background: #FFBA00;
+            display: block;
+            margin: 12px auto 0;
+            border-radius: 4px;
+            animation: expandWidth 0.6s ease-out;
+        }
+        @keyframes expandWidth {
+            from { width: 0; opacity: 0; }
+            to { width: 70px; opacity: 1; }
+        }
+        
+        /* Grades Grid & Cards */
+        .grades-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 40px 0 60px;
+        }
+        
+        /* Skeleton Loading Styles */
+        .skeleton-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #eef2f6;
+        }
+        .skeleton-thumbnail {
+            width: 100%;
+            height: 260px;
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+        .skeleton-title {
+            height: 24px;
+            width: 70%;
+            margin: 18px auto 8px;
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+            border-radius: 8px;
+        }
+        .skeleton-text {
+            height: 14px;
+            width: 85%;
+            margin: 0 auto 12px;
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+            border-radius: 6px;
+        }
+        .skeleton-badge {
+            height: 28px;
+            width: 80px;
+            margin: 4px auto 20px;
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+            border-radius: 30px;
+        }
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        
+        /* Actual Card Style */
+        .grade-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            box-shadow: 0 10px 30px 0px rgba(26,46,85,0.08);
+            border: 1px solid #eef2f6;
+            cursor: pointer;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        .grade-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px 0px rgba(26,46,85,0.12);
+        }
+        .grade-card .thumbnail {
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px 16px 0 0;
+        }
+        .grade-card img {
+            width: 100%;
+            height: auto;
+            min-height: 260px;
+            object-fit: cover;
+            transition: transform 0.5s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            display: block;
+        }
+        .grade-card:hover img {
+            transform: scale(1.05);
+        }
+        .grade-card h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 18px 16px 8px;
+            color: #001A42;
+        }
+        .grade-card p {
+            font-size: 14px;
+            color: #6c7a8a;
+            margin: 0 16px 12px;
+            line-height: 1.5;
+        }
+        .badge-new {
+            display: inline-block;
+            background: #FFBA00;
+            color: #001A42;
+            font-size: 12px;
+            font-weight: 800;
+            padding: 5px 14px;
+            border-radius: 30px;
+            margin-top: 4px;
+            transition: all 0.3s;
+        }
+        .grade-card:hover .badge-new {
+            transform: scale(1.05);
+            box-shadow: 0 2px 8px rgba(255,186,0,0.4);
+        }
+        
+        /* Motto Section */
+        .motto-section {
+            background: linear-gradient(120deg, #001A42, #002856);
+            margin: 30px 0 50px;
+            padding: 70px 20px;
+            border-radius: 70px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        .motto-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,186,0,0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+        .motto-section h3 {
+            font-size: 40px;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+        }
+        .motto-section p {
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Footer */
+        .footer-premium {
+            background: #0C1829;
+            color: #cfdee9;
+            padding: 50px 0 30px;
+            margin-top: 60px;
+            border-radius: 40px 40px 0 0;
+        }
+        .footer-inner {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+        .footer-col {
+            flex: 1;
+            min-width: 180px;
+        }
+        .footer-col h4 {
+            color: #FFBA00;
+            margin-bottom: 20px;
+        }
+        .social-icons {
+            display: flex;
+            gap: 16px;
+            margin: 20px 0;
+        }
+        .social-icons a {
+            background: #2a3a4e;
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: white;
+            transition: 0.3s;
+        }
+        .social-icons a:hover {
+            background: #FFBA00;
+            transform: translateY(-4px) rotate(360deg);
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            margin-top: 30px;
+            border-top: 1px solid #2a3a4e;
+            font-size: 14px;
+        }
+        .developer {
+            color: #FFBA00;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .developer:hover {
+            color: #fff;
+        }
+        
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            background: #FFBA00;
+            color: #001A42;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+            z-index: 999;
+            box-shadow: 0 4px 15px rgba(255,186,0,0.3);
+        }
+        .scroll-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        .scroll-top:hover {
+            background: #001A42;
+            color: #FFBA00;
+            transform: translateY(-5px);
+        }
+        
+        /* Page Transition Animation */
+        .page-transition {
+            animation: pageFade 0.6s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+        @keyframes pageFade {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: block;
+            }
+            .main-nav {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 320px;
+                height: 100vh;
+                background: white;
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 100px 30px;
+                transition: 0.3s;
+                z-index: 1001;
+                gap: 30px;
+                box-shadow: -5px 0 30px rgba(0,0,0,0.1);
+            }
+            .main-nav.open {
+                right: 0;
+            }
+            .nav-links {
+                flex-direction: column;
+                width: 100%;
+                gap: 20px;
+            }
+            .dropdown-menu {
+                position: static;
+                opacity: 1;
+                visibility: visible;
+                display: none;
+                box-shadow: none;
+                padding-right: 20px;
+                transform: none;
+            }
+            .hero-title {
+                font-size: 36px;
+            }
+            .hero-grid {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .motto-section h3 {
+                font-size: 28px;
+            }
+            .toolbar-info {
+                justify-content: center;
+                width: 100%;
+            }
+            .toolbar-wrapper {
+                justify-content: center;
+            }
+        }
+        .no-link-style {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body class="page-transition">
+<div id="page">
+    <!-- Professional Top Toolbar -->
+    <div class="top-toolbar">
+        <div class="container">
+            <div class="toolbar-wrapper">
+                <div class="toolbar-info">
+                    <span><i class="fas fa-phone-alt"></i> +201020572730</span>
+                    <span><i class="fas fa-envelope"></i> info@ahmed-algohary.com</span>
+                    <span><i class="fas fa-map-marker-alt"></i> مصر - القاهرة</span>
+                </div>
+                <div class="toolbar-social">
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://youtube.com/" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/201020572730" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <div class="toolbar-date" id="currentDate">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <header class="header-premium" data-aos="fade-down" data-aos-duration="800">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo-area">
+                    <a href="https://ahmed-algohary.com/">
+                        <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/Logo-Header.svg" alt="منصة الجوهري">
+                    </a>
+                </div>
+                <div class="main-nav" id="mainNav">
+                    <ul class="nav-links">
+                        <li class="active"><a href="https://ahmed-algohary.com/">الرئيسية</a></li>
+                        <li class="has-dropdown">
+                            <a href="#">المرحلة الثانوية <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="https://ahmed-algohary.com/course-category/1st-sec/">الصف الأول الثانوي</a></li>
+                                <li><a href="https://ahmed-algohary.com/course-category/2nd-sec/">الصف الثاني الثانوي</a></li>
+                                <li><a href="https://ahmed-algohary.com/course-category/3th-sec/">الصف الثالث الثانوي</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-dropdown">
+                            <a href="#">المرحلة الإعدادية <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="https://ahmed-algohary.com/course-category/1st-prep/">الصف الأول الإعدادي</a></li>
+                                <li><a href="https://ahmed-algohary.com/course-category/2nd-prep/">الصف الثاني الإعدادي</a></li>
+                                <li><a href="https://ahmed-algohary.com/course-category/3th-prep/">الصف الثالث الإعدادي</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div class="header-actions">
+                        <a href="https://ahmed-algohary.com/%d8%b5%d9%81%d8%ad%d8%a9-%d9%84%d9%88%d8%ad%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85/" class="btn-login">تسجيل دخول / إنشاء حساب</a>
+                    </div>
+                </div>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                    <h1 class="hero-title"><span>منصة</span> المواد الشرعية<br>للشيخ <span>أحمد الجوهري</span></h1>
+                    <p class="hero-desc">المواد الشرعية للمرحلتين الثانوية والإعدادية — تعلم متطور وأسلوب شيق.</p>
+                    <a href="https://ahmed-algohary.com/%D8%B5%D9%81%D8%AD%D8%A9-%D9%84%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85/" class="btn-hero">هيا لنبدأ <i class="fas fa-arrow-left"></i></a>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/hero-scaled.png" alt="الشيخ أحمد الجوهري">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="section-title" data-aos="fade-up" data-aos-duration="800">
+            <h2>الصفوف الدراسية</h2>
+        </div>
+        
+        <!-- Skeleton Loading Container -->
+        <div id="skeleton-loading" class="grades-grid">
+            <div class="skeleton-card"><div class="skeleton-thumbnail"></div><div class="skeleton-title"></div><div class="skeleton-text"></div><div class="skeleton-badge"></div></div>
+            <div class="skeleton-card"><div class="skeleton-thumbnail"></div><div class="skeleton-title"></div><div class="skeleton-text"></div><div class="skeleton-badge"></div></div>
+            <div class="skeleton-card"><div class="skeleton-thumbnail"></div><div class="skeleton-title"></div><div class="skeleton-text"></div><div class="skeleton-badge"></div></div>
+            <div class="skeleton-card"><div class="skeleton-thumbnail"></div><div class="skeleton-title"></div><div class="skeleton-text"></div><div class="skeleton-badge"></div></div>
+            <div class="skeleton-card"><div class="skeleton-thumbnail"></div><div class="skeleton-title"></div><div class="skeleton-text"></div><div class="skeleton-badge"></div></div>
+            <div class="skeleton-card"><div class="skeleton-thumbnail"></div><div class="skeleton-title"></div><div class="skeleton-text"></div><div class="skeleton-badge"></div></div>
+        </div>
+
+        <!-- Actual Cards Container -->
+        <div id="actual-cards" class="grades-grid" style="display: none;">
+            <a href="https://ahmed-algohary.com//course-category/1st-sec/" class="no-link-style">
+                <div class="grade-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="thumbnail">
+                        <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/1st-sec-1024x1024.png" alt="الصف الأول الثانوي">
+                    </div>
+                    <h3>الأول الثانوي</h3>
+                    <p>تأسيس قوي في المواد الشرعية</p>
+                    <span class="badge-new">مميز</span>
+                </div>
+            </a>
+            <a href="https://ahmed-algohary.com//course-category/2nd-sec/" class="no-link-style">
+                <div class="grade-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                    <div class="thumbnail">
+                        <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/2nd-sec-1024x1024.png" alt="الصف الثاني الثانوي">
+                    </div>
+                    <h3>الثاني الثانوي</h3>
+                    <p>تعمق أكثر في العلوم الشرعية</p>
+                </div>
+            </a>
+            <a href="https://ahmed-algohary.com//course-category/3th-sec/" class="no-link-style">
+                <div class="grade-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <div class="thumbnail">
+                        <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/3th-sec-1024x1024.png" alt="الصف الثالث الثانوي">
+                    </div>
+                    <h3>الثالث الثانوي</h3>
+                    <p>الاستعداد النهائي للشهادات</p>
+                </div>
+            </a>
+            <a href="https://ahmed-algohary.com/course-category/1st-prep/" class="no-link-style">
+                <div class="grade-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+                    <div class="thumbnail">
+                        <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/1st-prep-1024x1024.png" alt="الصف الأول الإعدادي">
+                    </div>
+                    <h3>الأول الإعدادي</h3>
+                    <p>بداية الطريق الصحيح</p>
+                </div>
+            </a>
+            <a href="https://ahmed-algohary.com/course-category/2nd-prep/" class="no-link-style">
+                <div class="grade-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="500">
+                    <div class="thumbnail">
+                        <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/2nd-prep-1024x1024.png" alt="الصف الثاني الإعدادي">
+                    </div>
+                    <h3>الثاني الإعدادي</h3>
+                    <p>بناء الشخصية العلمية</p>
+                </div>
+            </a>
+            <a href="https://ahmed-algohary.com/course-category/3th-prep/" class="no-link-style">
+                <div class="grade-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="600">
+                    <div class="thumbnail">
+                        <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/3th-prep-1024x1024.png" alt="الصف الثالث الإعدادي">
+                    </div>
+                    <h3>الثالث الإعدادي</h3>
+                    <p>التميز والإبداع</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="motto-section" data-aos="zoom-in" data-aos-duration="800" data-aos-offset="200">
+            <h3>علوا الهمة هو شعاري</h3>
+            <p>نسعى لتحقيق أعلى مستويات الجودة في التعليم الشرعي</p>
+        </div>
+    </div>
+
+    <footer class="footer-premium" data-aos="fade-up" data-aos-duration="800">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <img src="https://ahmed-algohary.com/wp-content/uploads/2026/02/Logo-Header.svg" alt="منصة الجوهري" style="height: 50px; margin-bottom: 20px;">
+                    <p>منصة متخصصة في تقديم المواد الشرعية بطريقة عصرية وميسرة للمرحلتين الثانوية والإعدادية.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="https://ahmed-algohary.com/" style="color:#cfdee9;">الرئيسية</a></li>
+                        <li><a href="https://ahmed-algohary.com/course-category/1st-sec/" style="color:#cfdee9;">المرحلة الثانوية</a></li>
+                        <li><a href="https://ahmed-algohary.com/course-category/1st-prep/" style="color:#cfdee9;">المرحلة الإعدادية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>تواصل معنا</h4>
+                    <p><i class="fas fa-phone-alt"></i> +201020572730</p>
+                    <p><i class="fas fa-envelope"></i> info@ahmed-algohary.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <span id="currentYear"></span> © جميع الحقوق محفوظة - منصة الجوهري <br>
+                <a href="https://wa.me/201020572730" class="developer" target="_blank">تطوير بواسطة Ziad Elsayed</a>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<!-- Scroll to Top Button -->
+<div class="scroll-top" id="scrollTop">
+    <i class="fas fa-arrow-up"></i>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    // Initialize AOS for scroll animations
+    AOS.init({
+        duration: 800,
+        once: false,
+        mirror: true,
+        offset: 100,
+        easing: 'ease-out-cubic'
+    });
+
+    // Set current date in toolbar
+    function updateDate() {
+        const now = new Date();
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        const dateString = now.toLocaleDateString('ar-EG', options);
+        document.querySelector('.toolbar-date span').textContent = dateString;
+    }
+    updateDate();
+
+    // Skeleton Loading Simulation
+    setTimeout(function() {
+        document.getElementById('skeleton-loading').style.display = 'none';
+        const actualCards = document.getElementById('actual-cards');
+        actualCards.style.display = 'grid';
+        actualCards.style.opacity = '0';
+        actualCards.style.transform = 'translateY(20px)';
+        actualCards.style.transition = 'all 0.5s ease';
+        setTimeout(() => {
+            actualCards.style.opacity = '1';
+            actualCards.style.transform = 'translateY(0)';
+        }, 50);
+        AOS.refresh();
+    }, 1800);
+
+    // Mobile menu toggle
+    const toggleBtn = document.getElementById('mobileToggle');
+    const mainNav = document.getElementById('mainNav');
+    if(toggleBtn) {
+        toggleBtn.addEventListener('click', () => mainNav.classList.toggle('open'));
+    }
+    document.querySelectorAll('.main-nav a').forEach(link => {
+        link.addEventListener('click', () => { if(window.innerWidth <= 768) mainNav.classList.remove('open'); });
+    });
+    document.getElementById('currentYear').innerText = new Date().getFullYear();
+    
+    // mobile dropdown
+    const dropItems = document.querySelectorAll('.has-dropdown > a');
+    dropItems.forEach(item => {
+        item.addEventListener('click', (e) => {
+            if(window.innerWidth <= 768) {
+                e.preventDefault();
+                const sub = item.nextElementSibling;
+                if(sub) sub.style.display = sub.style.display === 'block' ? 'none' : 'block';
+            }
+        });
+    });
+
+    // Scroll to Top Button
+    const scrollBtn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+        if(window.scrollY > 300) {
+            scrollBtn.classList.add('show');
+        } else {
+            scrollBtn.classList.remove('show');
+        }
+    });
+    scrollBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Header shrink on scroll
+    const header = document.querySelector('.header-premium');
+    window.addEventListener('scroll', () => {
+        if(window.scrollY > 50) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+
+    // Smooth page transition for internal links
+    document.querySelectorAll('a[href^="https://ahmed-algohary.com"]').forEach(link => {
+        if(link.href !== window.location.href && !link.hasAttribute('target') && !link.getAttribute('href').startsWith('#')) {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.body.style.opacity = '0';
+                document.body.style.transition = 'opacity 0.3s';
+                setTimeout(() => {
+                    window.location.href = this.href;
+                }, 300);
+            });
+        }
+    });
+</script>
+</body>
+</html>
